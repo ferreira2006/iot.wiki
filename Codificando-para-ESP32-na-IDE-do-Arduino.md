@@ -1,3 +1,5 @@
+## Para programar a placa ESP32 NODEMCU utilizando a IDE do Arduino faça as seguintes configurações na IDE:
+
 1. Adicionar repositório do esp8266:
 Na IDE do Arduino vá em Arquivo -> Preferências:
 
