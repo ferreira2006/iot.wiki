@@ -22,6 +22,9 @@
 > esptool.py --port /dev/ttyUSB0 --baud 115200 write_flash --flash_size=detect -fm dio 0 /home/[local onde foi baixado o .bin]/nodemcu-master-10-modules-....-float.bin
 - /dev/ttyUSB0 é a porta que o nodemcu está conectado, pode variara numeração, como: /dev/ttyUSB1
 
+- Formatar a memória: esptool.py --port /dev/ttyUSB0 erase_flash
+
+
 ***
 - Baixe o ESPlorer em https://github.com/4refr0nt/ESPlorer
 - Trata-se em uma IDE para codificação e gravação do código no nodemce. É multiplataforma (escrita em java) e é executada através do ESPlorer.jar
