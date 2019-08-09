@@ -29,3 +29,26 @@
 ![](https://lh3.googleusercontent.com/uDfLgG0HkQkukeLvLWtAfaFvea7Y8dCJ44U3pQYBKcbvejBG9Ob5cBNECGVeZvLcJLg3bIRz5G1c8lRUtZnPiWfuGWWbXcCO_uWJAdNtlOa2unpU6ogLR6TQ2bwXYoV41wWJ1TDo53XIvFwakdZhjMkJeNv-0jwHmySQMqiBhwLrk9jgIkKfwrYYH1t7XdTCuoVDZcbINipHGNtVigY58mdXapwPu0HU-FI_yQOCDUN0RXvq7s9FK4isYlaEHoOEEhS9obIv3TFzjAwR4fYzDyMvTJKUksV8ubp-d-ZKkStYJVcNjPmH1VU_hBvd1BnrZ78U0iiRZjRJoo8lZNOWpNrMzYxZwTKsUEb7dKlFP6BjozLqPE3GU0v11MEg8dz4TEOBhkiwBNE3BpGSyrcBjpklCc6_j7uosECIsMgSdV9Pt1hr4AlIk9nb4YObKxsP1igxP3_yRV3QkVYWpb8bwvBVMiKHWBsL_m91E9EWb9uUsDmuL2lRGyDWkJx_4C0sPy6FWLLa4j18TNEoa2ZTSkTVlJGwz5ykZhPjYevuwcpPRkPGbglcnfRiZqv6pjM9LRGOqrowZH789OJfrv2KjdQV3Af91Tnksghay7Sj0HubbjPz1Hm25e2j69Eg1LSzo60Oqu9Jrki5C6_EoRyCtwUjuopr2PDdPW8Pg3ZdSx8VPTI3jhkXpMgRHDTHSeXU9V1xrxBgz2ckT-Gxp6uhwh-A=w508-h289-no)
 
 
+***
+
+## Blink Lua
+
+![](https://photos.google.com/u/1/share/AF1QipNk426X3UjMaEArxxCpsGazCa--Jho9hcisXC7CzOip0fNKXWRxZ5CVSplrmv7vvQ/photo/AF1QipOoLK_85qKeht9lTRA2q5DrO8yWLvk4JKkcP5Z8?key=cmRheXBHZmt5SVZpYjNZVVR1M1Q4aklQMHprR0d3)
+
+>
+>led1 = 4
+>led2 = 0
+>
+>gpio.mode(led1, gpio.OUTPUT) --Definindo pino como saida
+>gpio.mode(led2, gpio.OUTPUT) --Definindo pino como saida>
+>
+>while true do
+>gpio.write(led1, gpio.HIGH)--Setando como valor alto
+>gpio.write(led2, gpio.LOW)--Setando como valor alto
+>tmr.delay(1000 * 1000) --Delay de 1 segundo
+>gpio.write(led1, gpio.LOW)
+>gpio.write(led2, gpio.HIGH)
+>tmr.delay(1000 * 1000)
+>end
+>
+
