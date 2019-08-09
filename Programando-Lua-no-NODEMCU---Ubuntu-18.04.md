@@ -35,20 +35,22 @@
 
 ![](https://photos.google.com/u/1/share/AF1QipNk426X3UjMaEArxxCpsGazCa--Jho9hcisXC7CzOip0fNKXWRxZ5CVSplrmv7vvQ/photo/AF1QipOoLK_85qKeht9lTRA2q5DrO8yWLvk4JKkcP5Z8?key=cmRheXBHZmt5SVZpYjNZVVR1M1Q4aklQMHprR0d3)
 
->
->led1 = 4
->led2 = 0
->
->gpio.mode(led1, gpio.OUTPUT) --Definindo pino como saida
->gpio.mode(led2, gpio.OUTPUT) --Definindo pino como saida>
->
->while true do
->gpio.write(led1, gpio.HIGH)--Setando como valor alto
->gpio.write(led2, gpio.LOW)--Setando como valor alto
->tmr.delay(1000 * 1000) --Delay de 1 segundo
->gpio.write(led1, gpio.LOW)
->gpio.write(led2, gpio.HIGH)
->tmr.delay(1000 * 1000)
->end
->
+```lua
+led1 = 4 -- ESP-12 LED
+led2 = 0 -- NodeMCU LED
+
+gpio.mode(led1, gpio.OUTPUT) -- Definindo saida
+gpio.mode(led2, gpio.OUTPUT) -- Definindo saida
+
+while true do
+gpio.write(led1, gpio.HIGH) -- Acende
+gpio.write(led2, gpio.LOW) -- Apaga
+
+tmr.delay(1000 * 1000) --Delay de 1 segundo
+
+gpio.write(led1, gpio.LOW) -- Apaga
+gpio.write(led2, gpio.HIGH) -- Acende
+tmr.delay(1000 * 1000)
+end
+
 
