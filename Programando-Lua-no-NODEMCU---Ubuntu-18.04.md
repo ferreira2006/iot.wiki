@@ -27,7 +27,7 @@
 
 ***
 - Baixe o ESPlorer em https://github.com/4refr0nt/ESPlorer
-- Trata-se em uma IDE para codificação e gravação do código no nodemce. É multiplataforma (escrita em java) e é executada através do ESPlorer.jar
+- Trata-se em uma IDE para codificação e gravação do código no nodemcu. É multiplataforma (escrita em java) e é executada através do ESPlorer.jar
 
 ![](https://lh3.googleusercontent.com/uDfLgG0HkQkukeLvLWtAfaFvea7Y8dCJ44U3pQYBKcbvejBG9Ob5cBNECGVeZvLcJLg3bIRz5G1c8lRUtZnPiWfuGWWbXcCO_uWJAdNtlOa2unpU6ogLR6TQ2bwXYoV41wWJ1TDo53XIvFwakdZhjMkJeNv-0jwHmySQMqiBhwLrk9jgIkKfwrYYH1t7XdTCuoVDZcbINipHGNtVigY58mdXapwPu0HU-FI_yQOCDUN0RXvq7s9FK4isYlaEHoOEEhS9obIv3TFzjAwR4fYzDyMvTJKUksV8ubp-d-ZKkStYJVcNjPmH1VU_hBvd1BnrZ78U0iiRZjRJoo8lZNOWpNrMzYxZwTKsUEb7dKlFP6BjozLqPE3GU0v11MEg8dz4TEOBhkiwBNE3BpGSyrcBjpklCc6_j7uosECIsMgSdV9Pt1hr4AlIk9nb4YObKxsP1igxP3_yRV3QkVYWpb8bwvBVMiKHWBsL_m91E9EWb9uUsDmuL2lRGyDWkJx_4C0sPy6FWLLa4j18TNEoa2ZTSkTVlJGwz5ykZhPjYevuwcpPRkPGbglcnfRiZqv6pjM9LRGOqrowZH789OJfrv2KjdQV3Af91Tnksghay7Sj0HubbjPz1Hm25e2j69Eg1LSzo60Oqu9Jrki5C6_EoRyCtwUjuopr2PDdPW8Pg3ZdSx8VPTI3jhkXpMgRHDTHSeXU9V1xrxBgz2ckT-Gxp6uhwh-A=w508-h289-no)
 
